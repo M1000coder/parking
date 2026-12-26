@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Total spaces",
+  "unit": "spaces",
+  "fields": [
+   {
+    "label": "Rows",
+    "default": 12.0
+   },
+   {
+    "label": "Spaces per row",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Free spaces now",
+  "unit": "spaces",
+  "fields": [
+   {
+    "label": "Total spaces",
+    "default": 216.0
+   },
+   {
+    "label": "Occupied",
+    "default": 154.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Occupancy rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Occupied",
+    "default": 154.0
+   },
+   {
+    "label": "Total spaces",
+    "default": 216.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Revenue per day",
+  "unit": "\u20ac/day",
+  "fields": [
+   {
+    "label": "Paid entries",
+    "default": 320.0
+   },
+   {
+    "label": "Average fee (\u20ac)",
+    "default": 4.5
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Revenue per space",
+  "unit": "\u20ac/space/day",
+  "fields": [
+   {
+    "label": "Daily revenue (\u20ac)",
+    "default": 1440.0
+   },
+   {
+    "label": "Spaces",
+    "default": 216.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Turnover per space",
+  "unit": "cars/space/day",
+  "fields": [
+   {
+    "label": "Entries per day",
+    "default": 640.0
+   },
+   {
+    "label": "Spaces",
+    "default": 216.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Average stay",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Occupied space-hours",
+    "default": 1296.0
+   },
+   {
+    "label": "Entries",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Monthly pass revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Pass holders",
+    "default": 85.0
+   },
+   {
+    "label": "Pass price (\u20ac)",
+    "default": 65.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "EV charging revenue",
+  "unit": "\u20ac/day",
+  "fields": [
+   {
+    "label": "EV sessions",
+    "default": 28.0
+   },
+   {
+    "label": "Fee per session (\u20ac)",
+    "default": 9.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Disabled spaces guide",
+  "unit": "spaces",
+  "fields": [
+   {
+    "label": "Total spaces",
+    "default": 216.0
+   },
+   {
+    "label": "Share (%)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Peak shortfall",
+  "unit": "spaces short",
+  "fields": [
+   {
+    "label": "Peak demand",
+    "default": 245.0
+   },
+   {
+    "label": "Total spaces",
+    "default": 216.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Annual revenue estimate",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "Daily revenue (\u20ac)",
+    "default": 1440.0
+   },
+   {
+    "label": "Open days",
+    "default": 350.0
+   }
+  ],
+  "expr": "a*b"
+ }
+]
