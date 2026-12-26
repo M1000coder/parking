@@ -1,0 +1,26 @@
+{
+  "name": "parking",
+  "tagline": "Parking for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "parking",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "parking-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "parking-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "parking-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
